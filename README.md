@@ -19,7 +19,7 @@ Yue Model Tool 是一個為了**更方便地編譯（訓練）YOLO 視覺模型*
 
 | 項目 | 說明 |
 |---|---|
-| 作業系統 | Windows / Linux / macOS，使用對應平台的執行檔即可 |
+| 作業系統 | Windows / Linux（壓縮包內附兩平台的已編譯執行檔） |
 | 瀏覽器 | 任何現代瀏覽器，用來開 Web UI |
 | Python | 3.8 以上（訓練功能需要；只開 UI、上傳檔案不需要） |
 | Ultralytics | `yolo` 指令的來源，安裝方式見下 |
@@ -58,8 +58,9 @@ pip install ultralytics
 
 ## 快速開始
 
-1. 執行編譯好的程式（Windows 雙擊或在命令視窗執行 `.exe`，
-   Linux / macOS 執行對應的執行檔）。它是前台運行，
+1. 執行編譯好的程式：Windows 用壓縮包根目錄的
+   `yue-model-tool-windows-x86_64.exe`（雙擊或在命令視窗執行），
+   Linux 用 `target/release/yue-model-tool-linux-x86_64`。它是前台運行，
    命令視窗會印出偵測到的硬體與 Web UI 網址，`Ctrl+C` 結束。
 2. 瀏覽器開 **http://127.0.0.1:7878**。
 3. **資源管理 → 資料集**：上傳 Roboflow 匯出的 YOLO 格式壓縮包
