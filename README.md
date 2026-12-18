@@ -19,7 +19,7 @@ Yue Model Tool 是一個為了**更方便地編譯（訓練）YOLO 視覺模型*
 
 | 項目 | 說明 |
 |---|---|
-| 作業系統 | Windows / Linux（壓縮包內附兩平台的已編譯執行檔） |
+| 作業系統 | Windows / Linux |
 | 瀏覽器 | 任何現代瀏覽器，用來開 Web UI |
 | Python | 3.8 以上（訓練功能需要；只開 UI、上傳檔案不需要） |
 | Ultralytics | `yolo` 指令的來源，安裝方式見下 |
